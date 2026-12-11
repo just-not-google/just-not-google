@@ -1,4 +1,4 @@
-<img src="header.png" alt="Final">
+<img src="header1.png" alt="Final">
 
 I stopped counting days when the terminal became my only light source. I used to write code to build things, but now I push commits just to see if the void echoes back. The stack traces in my console aren't bugs anymore; they are maps to a pitch-black forest where the flashlight never reaches. My reflection in the monitor is just a memory of a person, slowly being garbage collected by the system.
 
